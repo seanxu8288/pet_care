@@ -1,5 +1,8 @@
 # Dependencies
 node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
 
 # Next.js
 .next/
@@ -19,15 +22,25 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+*.log
 
 # Test and coverage output
 coverage/
+test-results/
+playwright-report/
 
 # Hosting and tool caches
 .vercel/
 .turbo/
+.cache/
+.eslintcache
+.swc/
+*.tsbuildinfo
 
 # OS and editor files
 .DS_Store
 Thumbs.db
 .vscode/
+.idea/
+*.swp
+*.swo
